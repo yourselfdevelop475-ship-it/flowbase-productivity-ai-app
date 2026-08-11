@@ -7,9 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "db:generate": "drizzle-kit generate",
-    "db:push": "drizzle-kit push",
-    "db:studio": "drizzle-kit studio"
+    "db:generate": "node scripts/drizzle-kit.cjs generate",
+    "db:push": "node scripts/drizzle-kit.cjs push",
+    "db:studio": "node scripts/drizzle-kit.cjs studio"
   },
   "dependencies": {
     "@clerk/nextjs": "^7.2.3",
