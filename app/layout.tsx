@@ -13,7 +13,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <ClerkProvider>
+    <ClerkProvider
+      signInForceRedirectUrl="/auth/sync"
+      signUpForceRedirectUrl="/auth/sync"
+    >
       <html lang="en">
         <body style={{ margin: 0, padding: 0 }}>
           {children}
